@@ -10,8 +10,13 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@vueup/vue-quill": "^1.2.0",
+    "bcrypt": "^6.0.0",
+    "next-auth": "4.21.1",
     "nuxt": "^4.2.1",
+    "stripe": "^20.0.0",
     "vue": "^3.5.25",
-    "vue-router": "^4.6.3"
+    "vue-router": "^4.6.3",
+    "vuedraggable": "^4.1.0"
   }
 }
